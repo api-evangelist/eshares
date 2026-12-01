@@ -64,5 +64,116 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Eshares is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/eshares
+eShares provides on‑chain equity infrastructure, enabling companies to tokenize ownership, manage cap tables, and trade tokenized equity via smart contracts. Built on blockchain and powered by AgentDAO, the platform offers transparency, compliance automation, and real‑time liquidity across Base and BNB Chain. It serves startups, enterprises, investors, and law firms with tools for token issuance, vesting schedules, and regulatory monitoring.
+
+**Areas:** Company · FinTech · Blockchain · Equity · Tokenization · API
+
+## Eshares on APIs.io
+
+Everything profiled for Eshares is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/eshares/](https://apis.io/providers/eshares/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Eshares API](https://apis.io/apis/eshares/eshares-api-2/) — Developers portal for Eshares providing tokenized equity infrastructure APIs.
+- [Eshares API](https://apis.io/apis/eshares/eshares-api/) — Eshares API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-01); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetApiEquityResponse](https://apis.io/schemas/eshares/eshares-get-api-equity-response/)
+- [GetApiGetpierevenueResponse](https://apis.io/schemas/eshares/eshares-get-api-getpierevenue-response/)
+- [GetApiGetshareResponse](https://apis.io/schemas/eshares/eshares-get-api-getshare-response/)
+- [GetApiV1DomainsIdEquityResponse](https://apis.io/schemas/eshares/eshares-get-api-v1-domains-id-equity-response/)
+- [GetApiV1DomainsResponse](https://apis.io/schemas/eshares/eshares-get-api-v1-domains-response/)
+- [GetApiV1GovernanceProposalsIdResponse](https://apis.io/schemas/eshares/eshares-get-api-v1-governance-proposals-id-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Eshares Context](https://apis.io/jsonld/eshares/eshares-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Eshares API Rules](https://apis.io/rules/eshares/eshares-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Eshares Domain Security](https://apis.io/security/eshares/eshares-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.eshares.com)
+- [Documentation](https://www.eshares.com/developers/documentation)
+- [Blog](https://blog.eshares.com/)
+- [Security](https://www.eshares.com/resources/security)
+- [Terms of service](https://www.eshares.com/terms)
+- [Privacy policy](https://www.eshares.com/privacy)
+- [GitHub](https://github.com/eshares)
+
+## API Evangelist rating
+
+**Kin Score 41.1** — developing · rubric 0.27.0 · scored 2026-12-01
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 48.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 15.8 |
+| Developer ergonomics | 21.4 |
+| Access clarity | 34.2 |
+
+**Agent readiness 19.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/eshares/](https://apis.io/providers/eshares/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Eshares: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/eshares/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
